@@ -1,5 +1,7 @@
 # AWS WordPress High Availability Infrastructure
 
+## Project Walkthrough: https://youtu.be/wkBjq1Mg9UU?si=OMJ4CNEi8Sm5Na_1
+
 ## 1. Project Overview
 
 This project implements a WordPress infrastructure on **Amazon Web Services (AWS)** using AWS Academy Learner Lab.
