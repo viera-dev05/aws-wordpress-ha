@@ -1,6 +1,6 @@
 # AWS WordPress High Availability Infrastructure
 
-## Project Walkthrough: https://youtu.be/wkBjq1Mg9UU?si=OMJ4CNEi8Sm5Na_1
+## [![Project Demo Video](https://img.youtube.com/vi/wkBjq1Mg9UU/0.jpg)](https://youtu.be/wkBjq1Mg9UU)
 
 ## 1. Project Overview
 
